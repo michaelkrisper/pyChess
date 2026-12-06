@@ -12,7 +12,7 @@ pytest                           # test_pychess.py, 44 tests, < 1 s
 ruff check .                     # config in pyproject.toml (E, F, W, I; 140 cols)
 ```
 
-CI (`.github/workflows/ci.yml`) runs ruff on 3.15 and pytest on 3.9 and 3.15.
+CI (`.github/workflows/ci.yml`) runs ruff on 3.15 and pytest on 3.9, 3.14 and 3.15.
 
 ## Architecture
 
